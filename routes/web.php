@@ -1,5 +1,6 @@
 <?php
 
+use App\Models\Borrowing;
 use App\Http\Controllers\BorrowingController;
 use App\Http\Controllers\CartController;
 use App\Http\Controllers\CategoryController;
@@ -12,7 +13,6 @@ use App\Http\Controllers\UnitController;
 use App\Http\Controllers\UsedController;
 use App\Http\Controllers\UserController;
 use App\Http\Controllers\WebController;
-use App\Models\Borrowing;
 use Illuminate\Support\Facades\Route;
 
 Route::get('login', [UserController::class, 'auth'])->name('auth');
